@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashutosh Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Search city..." spellcheck="false">
+            <button id="search-btn"><i data-lucide="search"></i></button>
+        </div>
+
+        <div class="weather-display" id="weather-card">
+            <div class="main-info">
+                <h1 id="city-name">--</h1>
+                <p id="date">Welcome</p>
+                <div class="temp-container">
+                    <span id="temperature">--</span><span class="unit">°C</span>
+                </div>
+                <p id="description">Enter a city to begin</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i data-lucide="droplets"></i>
+                    <span id="humidity">--%</span>
+                    <p>Humidity</p>
+                </div>
+                <div class="stat-card">
+                    <i data-lucide="wind"></i>
+                    <span id="wind-speed">-- km/h</span>
+                    <p>Wind</p>
+                </div>
+                <div class="stat-card">
+                    <i data-lucide="thermometer"></i>
+                    <span id="feels-like">--°C</span>
+                    <p>Feels Like</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
